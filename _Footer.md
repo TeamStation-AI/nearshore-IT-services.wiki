@@ -6,7 +6,7 @@ Thank you for exploring the **TeamStation AI GitHub Wiki**! We’re committed to
 
 🔗 [Visit our website](https://teamstation.dev/) for more insights into our process, success stories, and services.  
 📖 Explore our [articles on Nearshore IT Staffing](https://teamstation.dev/nearshore-it-staffing-articles) for deep dives into our hiring methodology.  
-📧 Have questions or want to start building your team? [Contact us](mailto:info@teamstation.dev) to connect with one of our experts today!
+📧 Have questions or want to start building your team? [Contact us](mailto:lonnie@teamstation.io) to connect with one of our experts today!
 
 ---
 
