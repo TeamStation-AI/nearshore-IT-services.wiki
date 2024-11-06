@@ -1,3 +1,5 @@
+![Nearshore Top IT Talent from Latin America TeamStation AI](https://blog-api.getblog.app/customer/post/67085e6eb0a3dc62132e6320/preview?w=2340)
+
 **TeamStation AI** is an **AI-powered platform** that bridges the gap between U.S. companies and Latin America's vast talent pool. Our platform not only identifies the right tech talent but also governs **remote software engineering teams** with **precision and clarity**. Using a blend of AI, structured assessments, compliance tools, and real-time tracking, we create a **cost-effective** and **culturally aligned** experience for companies and tech professionals alike.
 
 Explore our innovative solutions:
@@ -92,3 +94,4 @@ For more information, visit:
 - [TeamStation AI Homepage](https://teamstation.dev)
   
 *TeamStation AI—Bringing the best of Latin America’s tech talent to your doorstep.* 🌎💼
+![Dan Diachenko pushes the AI revolution with the first Nearshore IT Workforce SaaS Platform](https://blog-api.getblog.app/customer/post/671ad21d68dae5db7cd8ac1a/preview?w=2340)
