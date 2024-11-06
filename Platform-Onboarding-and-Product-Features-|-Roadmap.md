@@ -1,3 +1,5 @@
+![Onboarding with TeamStation AI to hire evelopers in Latin America](https://blog-api.getblog.app/customer/post/66c0c7cde8ab4bcddbf358a0/preview?w=2340)
+
 # TeamStation AI Client Onboarding Process 🚀
 
 Welcome to **TeamStation AI**! This guide provides a step-by-step walkthrough of our client onboarding process, from the initial **demo call** to setting up job requisitions and configuring essential security and role-specific requirements. We are committed to making your experience with us seamless, transparent, and highly customizable, ensuring your Nearshore IT staffing journey is both efficient and secure.
