@@ -1,0 +1,4 @@
+[How to Hire DevOps in LATAM](https://teamstation.dev/nearshore-it-staffing-articles/how-to-hire-devops-engineers-in-latin-america)
+[Top Nearshore IT Staffing Systems and Innovators](https://teamstation.dev/nearshore-it-staffing-articles/who-are-the-real-top-nearshore-it-staffing-companies)
+[How to Hire AI Prompt Engineers in Latin America](https://teamstation.dev/nearshore-it-staffing-articles/how-to-hire-top-ai-prompt-engineers-from-latin-america)
+[How to Hire QA Automation Engineers in LATAM](https://teamstation.dev/nearshore-it-staffing-articles/how-we-hire-qa-automation-engineers-in-latin-america)
